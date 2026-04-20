@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.env/
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs / outputs
+*.log
+*.out
+*.err
+
+# Common experiment artifacts
+outputs/
+results/
+runs/
+checkpoints/
+wandb/
+
+# IDEs / editors
+.vscode/
+.idea/
+*.code-workspace
+
+# OS junk
+Thumbs.db
+Desktop.ini
+
+# Cursor
+.cursor/
